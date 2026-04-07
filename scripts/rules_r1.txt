@@ -1,0 +1,11 @@
+load_new_config_file router-1.json
+swap_configs
+table_add table_host forward 11.0.1.11 0 0 => 1A:E2:66:39:E1:ED 3E:BA:D9:C8:0C:81 2
+table_add table_host forward 11.0.1.11 1 0 => 1A:E2:66:39:E1:ED 3E:BA:D9:C8:0C:81 2
+table_add table_internet forward 12.0.1.0/24 2 0 => 12:BA:96:43:90:82 3A:B9:F6:3B:1A:E7 1
+table_add table_host forward 11.0.1.11 0 1 => 1A:E2:66:39:E1:ED 3E:BA:D9:C8:0C:81 2
+table_add table_host forward 11.0.1.11 1 1 => 1A:E2:66:39:E1:ED 3E:BA:D9:C8:0C:81 2
+table_add table_internet forward 12.0.1.0/24 2 1 => 2E:DD:8B:DF:11:69 42:D3:1F:8C:B3:EE 0
+table_add table_host forward 11.0.1.11 0 2 => 1A:E2:66:39:E1:ED 3E:BA:D9:C8:0C:81 2
+table_add table_host forward 11.0.1.11 1 2 => 1A:E2:66:39:E1:ED 3E:BA:D9:C8:0C:81 2
+table_add table_internet forward 12.0.1.0/24 2 2 => 12:BA:96:43:90:82 3A:B9:F6:3B:1A:E7 1

@@ -1,0 +1,26 @@
+load_new_config_file router-1.json
+swap_configs
+table_add table_internet forward 11.0.1.0/24 0 0 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 11.0.1.0/24 1 0 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 11.0.1.0/24 2 0 => 4A:C5:99:2C:40:65 0E:A5:22:54:FE:17 1
+table_add table_internet forward 11.0.1.0/24 3 0 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 12.0.1.0/24 0 0 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 12.0.1.0/24 1 0 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 12.0.1.0/24 2 0 => 4A:C5:99:2C:40:65 0E:A5:22:54:FE:17 1
+table_add table_internet forward 12.0.1.0/24 3 0 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 11.0.1.0/24 0 1 => 4A:C5:99:2C:40:65 0E:A5:22:54:FE:17 1
+table_add table_internet forward 11.0.1.0/24 1 1 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 11.0.1.0/24 2 1 => 4A:C5:99:2C:40:65 0E:A5:22:54:FE:17 1
+table_add table_internet forward 11.0.1.0/24 3 1 => 4A:C5:99:2C:40:65 0E:A5:22:54:FE:17 1
+table_add table_internet forward 12.0.1.0/24 0 1 => 4A:C5:99:2C:40:65 0E:A5:22:54:FE:17 1
+table_add table_internet forward 12.0.1.0/24 1 1 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 12.0.1.0/24 2 1 => 4A:C5:99:2C:40:65 0E:A5:22:54:FE:17 1
+table_add table_internet forward 12.0.1.0/24 3 1 => 4A:C5:99:2C:40:65 0E:A5:22:54:FE:17 1
+table_add table_internet forward 11.0.1.0/24 0 2 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 11.0.1.0/24 1 2 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 11.0.1.0/24 2 2 => 4A:C5:99:2C:40:65 0E:A5:22:54:FE:17 1
+table_add table_internet forward 11.0.1.0/24 3 2 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 12.0.1.0/24 0 2 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 12.0.1.0/24 1 2 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2
+table_add table_internet forward 12.0.1.0/24 2 2 => 4A:C5:99:2C:40:65 0E:A5:22:54:FE:17 1
+table_add table_internet forward 12.0.1.0/24 3 2 => 3A:26:B5:59:6E:28 0E:CE:66:95:F6:1E 2

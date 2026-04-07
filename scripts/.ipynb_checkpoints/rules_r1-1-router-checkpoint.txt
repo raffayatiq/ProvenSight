@@ -1,0 +1,23 @@
+table_clear table_host
+table_clear table_internet
+
+load_new_config_file router-1.json
+swap_configs
+
+# ---------- Exact host routes ----------
+# dst = 12.0.1.11 (h2)  -> egress PORT 1 (r1p1)
+table_add table_host forward 12.0.1.11 0 0 => 02:93:51:8C:67:3E 02:F2:75:E5:A6:70 1
+table_add table_host forward 12.0.1.11 1 0 => 02:93:51:8C:67:3E 02:F2:75:E5:A6:70 1
+
+# dst = 11.0.1.11 (h1)  -> egress PORT 0 (r1p0)
+table_add table_host forward 11.0.1.11 0 0 => 02:9C:A4:CD:90:3D 06:D7:C7:9E:93:8F 0
+table_add table_host forward 11.0.1.11 1 0 => 02:9C:A4:CD:90:3D 06:D7:C7:9E:93:8F 0
+
+# ---------- Subnet catch-alls (optional but helpful) ----------
+# any 12.0.1.x  -> PORT 1 (toward h2)
+table_add table_internet forward 12.0.1.0/24 2 0 => 02:93:51:8C:67:3E 02:F2:75:E5:A6:70 1
+table_add table_internet forward 12.0.1.0/24 2 1 => 02:93:51:8C:67:3E 02:F2:75:E5:A6:70 1
+
+# any 11.0.1.x  -> PORT 0 (toward h1)
+table_add table_internet forward 11.0.1.0/24 2 0 => 02:9C:A4:CD:90:3D 06:D7:C7:9E:93:8F 0
+table_add table_internet forward 11.0.1.0/24 2 1 => 02:9C:A4:CD:90:3D 06:D7:C7:9E:93:8F 0

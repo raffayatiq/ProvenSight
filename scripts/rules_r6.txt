@@ -1,0 +1,14 @@
+load_new_config_file router-1.json
+swap_configs
+table_add table_internet forward 12.0.1.0/24 0 0 => 0A:F3:F5:61:57:C4 3A:38:50:07:04:67 1
+table_add table_internet forward 12.0.1.0/24 2 0 => 0A:F3:F5:61:57:C4 3A:38:50:07:04:67 1
+table_add table_internet forward 11.0.1.0/24 2 0 => 0E:D3:E5:1F:C1:60 36:30:7D:5C:07:90 0
+table_add table_internet forward 11.0.1.0/24 1 0 => 0E:D3:E5:1F:C1:60 36:30:7D:5C:07:90 0
+table_add table_internet forward 12.0.1.0/24 0 1 => 0A:F3:F5:61:57:C4 3A:38:50:07:04:67 1
+table_add table_internet forward 12.0.1.0/24 2 1 => 0A:F3:F5:61:57:C4 3A:38:50:07:04:67 1
+table_add table_internet forward 11.0.1.0/24 2 1 => 0E:D3:E5:1F:C1:60 36:30:7D:5C:07:90 0
+table_add table_internet forward 11.0.1.0/24 1 1 => 0E:CE:66:95:F6:1E 3A:26:B5:59:6E:28 2
+table_add table_internet forward 12.0.1.0/24 0 2 => 0A:F3:F5:61:57:C4 3A:38:50:07:04:67 1
+table_add table_internet forward 12.0.1.0/24 2 2 => 0A:F3:F5:61:57:C4 3A:38:50:07:04:67 1
+table_add table_internet forward 11.0.1.0/24 2 2 => 0E:D3:E5:1F:C1:60 36:30:7D:5C:07:90 0
+table_add table_internet forward 11.0.1.0/24 1 2 => 0E:D3:E5:1F:C1:60 36:30:7D:5C:07:90 0
