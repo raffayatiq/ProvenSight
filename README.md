@@ -75,11 +75,7 @@ the model, and report per-*k* F1/Precision/Recall on validation and test splits.
 ### Reproducing the data collection (requires FABRIC testbed)
 
 The `data_collection_pipeline.ipynb` notebook orchestrates the full experiment
-on a [FABRIC](https://fabric-testbed.net/) slice.  It requires:
-
-1. A FABRIC account and a provisioned slice with the 9-router mesh topology.
-2. [`fabrictestbed-extensions`](https://github.com/awolosewicz/fabrictestbed-extensions) cloned into the repo root.
-3. SPADE installed on the analyzer node.
+on a [FABRIC](https://fabric-testbed.net/) slice.
 
 The notebook walks through testbed initialization, SPADE transformer upload,
 segment discovery, fault-set generation with shortest-path deduplication, and
@@ -98,21 +94,6 @@ For **GNN training only** (no testbed):
 For **data collection** (FABRIC testbed):
 
 - FABRIC account with sufficient resources for a 9-router + 2-host + 14-monitor slice
-- [`fabrictestbed-extensions`](https://github.com/awolosewicz/fabrictestbed-extensions)
-- SPADE with Quickstep storage backend
-- DPDK (for `crease_monitor`)
-
-## Citation
-
-If you use this code or data, please cite:
-
-```bibtex
-@article{astranet2026,
-  title     = {{AstraNet}: Graph-Learning-Based Anomaly Localization in Programmable Networks},
-  author    = {TODO},
-  year      = {2026},
-}
-```
 
 ## License
 
