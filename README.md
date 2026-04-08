@@ -9,7 +9,7 @@ network segment as normal or anomalous.
 
 ![Testbed topology](topology.png)
 
-The testbed is a 9-router P4-programmable mesh with two end-hosts (`h1`, `h2`).
+The topology is a 9-router P4-programmable mesh with two end-hosts (`h1`, `h2`).
 Each link is instrumented with a dedicated DPDK-based monitoring node (omitted
 from the diagram for clarity) that feeds provenance records into
 [SPADE](https://github.com/ashish-gehani/SPADE).
@@ -18,11 +18,11 @@ from the diagram for clarity) that feeds provenance records into
 
 ```
 ├── data_collection_pipeline.ipynb   # Testbed orchestration, fault injection, feature extraction
-├── gnn_train_eval.ipynb             # GNN training and per-k evaluation
+├── gnn_train_eval.ipynb             # GNN training and per-fault-cardinality-*k* evaluation
 ├── data/                            # Released datasets (Δt = 1.0, 2.5, 5.0 s)
 ├── crease_monitor/                  # DPDK packet monitor and SPADE reader
 ├── transformers/                    # SPADE graph transformers (Java)
-├── switches/                        # P4₁₆ switch programs and forwarding rules
+├── switches/                        # P4 switch programs and forwarding rules
 └── scripts/                         # Slice setup, baseline tests, fault injection
 ```
 
@@ -70,7 +70,7 @@ jupyter notebook gnn_train_eval.ipynb
 Set `GRANULARITY` in the notebook to `"1.0"`, `"2.5"`, or `"5.0"` to select
 the time-window resolution.  The notebook will locate the corresponding
 tarballs, extract them, build the graph topology from `metadata.json`, train
-the model, and report per-*k* F1/Precision/Recall on validation and test splits.
+the model, and report per-fault-cardinality-*k* F1/Precision/Recall on validation and test splits.
 
 ### Reproducing the data collection (requires FABRIC testbed)
 
