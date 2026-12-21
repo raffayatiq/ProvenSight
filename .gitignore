@@ -1,0 +1,11 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+# Written by scripts/custom_setup.py
+*_bash_history
+# Extracted by the GNN notebooks
+mesh/gnn_data/
+leaf-spine/gnn_paper_data/
+# Written by initialize_logging() in scripts/custom_setup.py
+jupyter_code_log.txt

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Leaf-spine 2x4 topology (v2)</title>
+<style>
+  svg { --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --line:#8c959f; --node:#f6f8fa; --edge:#d0d7de;
+         --fault:#fff1e5; --fault-edge:#bc4c00; --mon:#0969da; --mon-fg:#ffffff; }
+  @media (prefers-color-scheme: dark) {
+    svg { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --line:#656c76; --node:#161b22; --edge:#3d444d;
+           --fault:#2d1a0e; --fault-edge:#f0883e; --mon:#4493f8; --mon-fg:#0d1117; }
+  }
+  .bg { fill: var(--bg); }
+  .link { stroke: var(--line); stroke-width: 1.6; }
+  .veth { stroke: var(--line); stroke-width: 1.6; stroke-dasharray: 4 4; }
+  .router, .host { fill: var(--node); stroke: var(--edge); stroke-width: 1.5; }
+  .fault { fill: var(--fault); stroke: var(--fault-edge); stroke-width: 1.5; }
+  .ns { fill: var(--bg); stroke: var(--line); stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .mon { fill: var(--mon); stroke: var(--bg); stroke-width: 2; }
+  .mont { fill: var(--mon-fg); font-size: 11px; font-weight: 600; }
+  .t { fill: var(--fg); font-size: 13px; }
+  .tb { fill: var(--fg); font-size: 14px; font-weight: 600; }
+  .small { fill: var(--muted); font-size: 11.5px; }
+  .port { fill: var(--muted); font-size: 10px; }
+  .title { fill: var(--fg); font-size: 17px; font-weight: 600; }
+</style>
+<rect class="bg" width="1000" height="720"/>
+<line x1="261.0" y1="195.0" x2="148.0" y2="365.0" class="link"/>
+<line x1="287.0" y1="195.0" x2="368.0" y2="365.0" class="link"/>
+<line x1="313.0" y1="195.0" x2="588.0" y2="365.0" class="link"/>
+<line x1="339.0" y1="195.0" x2="808.0" y2="365.0" class="link"/>
+<line x1="661.0" y1="195.0" x2="192.0" y2="365.0" class="link"/>
+<line x1="687.0" y1="195.0" x2="412.0" y2="365.0" class="link"/>
+<line x1="713.0" y1="195.0" x2="632.0" y2="365.0" class="link"/>
+<line x1="739.0" y1="195.0" x2="852.0" y2="365.0" class="link"/>
+<line x1="170.0" y1="425.0" x2="170.0" y2="540.0" class="link"/>
+<line x1="390.0" y1="425.0" x2="390.0" y2="540.0" class="link"/>
+<line x1="610.0" y1="425.0" x2="610.0" y2="540.0" class="link"/>
+<line x1="830.0" y1="425.0" x2="830.0" y2="540.0" class="link"/>
+<line x1="300.0" y1="80.0" x2="300.0" y2="145.0" class="veth"/>
+<text x="308" y="118" class="small" text-anchor="start">p4 · veth (unmonitored)</text>
+<line x1="700.0" y1="80.0" x2="700.0" y2="145.0" class="veth"/>
+<text x="708" y="118" class="small" text-anchor="start">p4 · veth (unmonitored)</text>
+<circle cx="229.4" cy="242.6" r="11" class="mon"/>
+<text x="229.4" y="246.6" class="mont" text-anchor="middle">0</text>
+<circle cx="309.7" cy="242.6" r="11" class="mon"/>
+<text x="309.7" y="246.6" class="mont" text-anchor="middle">1</text>
+<circle cx="390.0" cy="242.6" r="11" class="mon"/>
+<text x="390.0" y="246.6" class="mont" text-anchor="middle">2</text>
+<circle cx="470.3" cy="242.6" r="11" class="mon"/>
+<text x="470.3" y="246.6" class="mont" text-anchor="middle">3</text>
+<circle cx="529.7" cy="242.6" r="11" class="mon"/>
+<text x="529.7" y="246.6" class="mont" text-anchor="middle">4</text>
+<circle cx="610.0" cy="242.6" r="11" class="mon"/>
+<text x="610.0" y="246.6" class="mont" text-anchor="middle">5</text>
+<circle cx="690.3" cy="242.6" r="11" class="mon"/>
+<text x="690.3" y="246.6" class="mont" text-anchor="middle">6</text>
+<circle cx="770.6" cy="242.6" r="11" class="mon"/>
+<text x="770.6" y="246.6" class="mont" text-anchor="middle">7</text>
+<circle cx="170.0" cy="482.5" r="11" class="mon"/>
+<text x="170.0" y="486.5" class="mont" text-anchor="middle">8</text>
+<circle cx="390.0" cy="482.5" r="11" class="mon"/>
+<text x="390.0" y="486.5" class="mont" text-anchor="middle">9</text>
+<circle cx="610.0" cy="482.5" r="11" class="mon"/>
+<text x="610.0" y="486.5" class="mont" text-anchor="middle">10</text>
+<circle cx="830.0" cy="482.5" r="11" class="mon"/>
+<text x="830.0" y="486.5" class="mont" text-anchor="middle">11</text>
+<rect x="240" y="40" width="120" height="40" rx="8" class="ns"/>
+<text x="300" y="57" class="tb" text-anchor="middle">src-r1 netns</text>
+<text x="300" y="72" class="small" text-anchor="middle">21–24.0.1.11</text>
+<rect x="640" y="40" width="120" height="40" rx="8" class="ns"/>
+<text x="700" y="57" class="tb" text-anchor="middle">src-r2 netns</text>
+<text x="700" y="72" class="small" text-anchor="middle">31–34.0.1.11</text>
+<rect x="230" y="145" width="140" height="50" rx="8" class="router"/>
+<text x="300" y="164" class="tb" text-anchor="middle">r1</text>
+<text x="300" y="177" class="small" text-anchor="middle">BMv2 · 6 regions</text>
+<text x="261.0" y="191" class="port" text-anchor="middle">p0</text>
+<text x="287.0" y="191" class="port" text-anchor="middle">p1</text>
+<text x="313.0" y="191" class="port" text-anchor="middle">p2</text>
+<text x="339.0" y="191" class="port" text-anchor="middle">p3</text>
+<rect x="630" y="145" width="140" height="50" rx="8" class="router"/>
+<text x="700" y="164" class="tb" text-anchor="middle">r2</text>
+<text x="700" y="177" class="small" text-anchor="middle">BMv2 · 6 regions</text>
+<text x="661.0" y="191" class="port" text-anchor="middle">p0</text>
+<text x="687.0" y="191" class="port" text-anchor="middle">p1</text>
+<text x="713.0" y="191" class="port" text-anchor="middle">p2</text>
+<text x="739.0" y="191" class="port" text-anchor="middle">p3</text>
+<rect x="110" y="365" width="120" height="60" rx="8" class="fault"/>
+<text x="132" y="378" class="port" text-anchor="middle">p0</text>
+<text x="208" y="378" class="port" text-anchor="middle">p1</text>
+<text x="170" y="392" class="tb" text-anchor="middle">r3</text>
+<text x="170" y="406" class="small" text-anchor="middle">BMv2 · 3 regions</text>
+<text x="170" y="420" class="port" text-anchor="middle">p2</text>
+<rect x="120" y="540" width="100" height="40" rx="8" class="host"/>
+<text x="170" y="557" class="tb" text-anchor="middle">h1</text>
+<text x="170" y="572" class="small" text-anchor="middle">11.0.1.11</text>
+<rect x="330" y="365" width="120" height="60" rx="8" class="fault"/>
+<text x="352" y="378" class="port" text-anchor="middle">p0</text>
+<text x="428" y="378" class="port" text-anchor="middle">p1</text>
+<text x="390" y="392" class="tb" text-anchor="middle">r4</text>
+<text x="390" y="406" class="small" text-anchor="middle">BMv2 · 3 regions</text>
+<text x="390" y="420" class="port" text-anchor="middle">p2</text>
+<rect x="340" y="540" width="100" height="40" rx="8" class="host"/>
+<text x="390" y="557" class="tb" text-anchor="middle">h2</text>
+<text x="390" y="572" class="small" text-anchor="middle">12.0.1.11</text>
+<rect x="550" y="365" width="120" height="60" rx="8" class="fault"/>
+<text x="572" y="378" class="port" text-anchor="middle">p0</text>
+<text x="648" y="378" class="port" text-anchor="middle">p1</text>
+<text x="610" y="392" class="tb" text-anchor="middle">r5</text>
+<text x="610" y="406" class="small" text-anchor="middle">BMv2 · 3 regions</text>
+<text x="610" y="420" class="port" text-anchor="middle">p2</text>
+<rect x="560" y="540" width="100" height="40" rx="8" class="host"/>
+<text x="610" y="557" class="tb" text-anchor="middle">h3</text>
+<text x="610" y="572" class="small" text-anchor="middle">13.0.1.11</text>
+<rect x="770" y="365" width="120" height="60" rx="8" class="fault"/>
+<text x="792" y="378" class="port" text-anchor="middle">p0</text>
+<text x="868" y="378" class="port" text-anchor="middle">p1</text>
+<text x="830" y="392" class="tb" text-anchor="middle">r6</text>
+<text x="830" y="406" class="small" text-anchor="middle">BMv2 · 3 regions</text>
+<text x="830" y="420" class="port" text-anchor="middle">p2</text>
+<rect x="780" y="540" width="100" height="40" rx="8" class="host"/>
+<text x="830" y="557" class="tb" text-anchor="middle">h4</text>
+<text x="830" y="572" class="small" text-anchor="middle">14.0.1.11</text>
+<text x="20" y="28" class="title" text-anchor="start">Leaf-spine 2×4 (v2)</text>
+<rect x="20" y="613" width="34" height="22" rx="5" class="router"/>
+<text x="62" y="629" class="t" text-anchor="start">BMv2 router</text>
+<rect x="180" y="613" width="34" height="22" rx="5" class="fault"/>
+<text x="222" y="629" class="t" text-anchor="start">BMv2 router, faultable (20% loss)</text>
+<rect x="470" y="613" width="34" height="22" rx="5" class="host"/>
+<text x="512" y="629" class="t" text-anchor="start">receiver host</text>
+<rect x="630" y="613" width="34" height="22" rx="5" class="ns"/>
+<text x="672" y="629" class="t" text-anchor="start">source namespace</text>
+<circle cx="826" cy="624" r="11" class="mon"/>
+<text x="826" y="628" class="mont" text-anchor="middle">n</text>
+<text x="844" y="629" class="t" text-anchor="start">monitor ID n</text>
+<text x="20" y="661" class="small" text-anchor="start">12 monitored links, 24 regions: each pair of monitored ports on a router (r1/r2: p0–p3 → 6 each; r3–r6: p0–p1, p0–p2, p1–p2 → 3 each).</text>
+<text x="20" y="679" class="small" text-anchor="start">Each monitor sits inline on its link and mirrors every packet to the analyzer over the control network (not shown).</text>
+</svg>
